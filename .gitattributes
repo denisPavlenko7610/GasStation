@@ -1,0 +1,8 @@
+Assets/Models/Interactable/Cars/PostapocalipticCar/textures/555_Car_CAG24_Normal.png filter=lfs diff=lfs merge=lfs -text
+Assets/Models/Interactable/Cars/PostapocalipticCar/textures/Car_CAG24_Base_Color.png filter=lfs diff=lfs merge=lfs -text
+Assets/_External/Gas[[:space:]]station/Art/Texture/Station[[:space:]]Canopy/Station_Canopy_AlbedoTransparency.png filter=lfs diff=lfs merge=lfs -text
+Assets/_External/Gas[[:space:]]station/Art/Texture/Station[[:space:]]Canopy/Station_Canopy_MetallicSmoothness.png filter=lfs diff=lfs merge=lfs -text
+**/555_Car_CAG24_Normal.png filter=lfs diff=lfs merge=lfs -text
+**/Car_CAG24_Base_Color.png filter=lfs diff=lfs merge=lfs -text
+**/Station_Canopy_AlbedoTransparency.png filter=lfs diff=lfs merge=lfs -text
+**/Station_Canopy_MetallicSmoothness.png filter=lfs diff=lfs merge=lfs -text
