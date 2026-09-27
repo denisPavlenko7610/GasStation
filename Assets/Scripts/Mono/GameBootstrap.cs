@@ -13,9 +13,15 @@ namespace GasStation.Mono
     /// </summary>
     public static class GameBootstrap
     {
+        /// <summary>Scenes of the DOTS course live here; they run without the game's menu, HUD and pause.</summary>
+        private const string LessonsFolder = "Assets/Scripts/Lessons/";
+
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
         private static void Initialize()
         {
+            if (SceneManager.GetActiveScene().path.StartsWith(LessonsFolder))
+                return;
+
             GameSettings.Load();
             SettingsApplier.ApplyAll();
 

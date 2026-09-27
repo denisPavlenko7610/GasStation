@@ -1,7 +1,7 @@
 {
   "dependencies": {
-    "com.unity.addressables": "2.11.2",
     "com.coplaydev.unity-mcp": "https://github.com/CoplayDev/unity-mcp.git?path=/MCPForUnity#main",
+    "com.unity.addressables": "2.11.2",
     "com.unity.collab-proxy": "2.13.6",
     "com.unity.entities": "6.6.0",
     "com.unity.entities.graphics": "6.6.0",
@@ -9,6 +9,7 @@
     "com.unity.inputsystem": "1.20.0",
     "com.unity.localization": "1.5.13",
     "com.unity.multiplayer.center": "2.0.1",
+    "com.unity.netcode": "6.6.0",
     "com.unity.physics": "6.6.0",
     "com.unity.postprocessing": "3.5.4",
     "com.unity.render-pipelines.universal": "17.6.0",
